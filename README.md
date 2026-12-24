@@ -27,14 +27,24 @@ The design prioritizes compact component placement and integration of the electr
 
 The PCB was designed specifically for the Micromouse robot, with component placement and board layout arranged to accommodate the robot's electronic requirements within a compact footprint.
 
-**Design files:** The original schematic and editable PCB source files are currently unavailable. The repository therefore documents the available final PCB design and physical hardware.
+**Design files:** The original schematic and editable PCB source files are currently unavailable. The repository therefore documents the available final PCB design and physical hardware. The component-level architecture, pin assignments, PCB dimensions, layer count, and electrical ratings have not been independently documented.
 
 ## Hardware Documentation
 
 Currently available:
 
 - Final PCB layout image.
-- Physical manufactured PCB.
+- Two photographs of the manufactured PCB.
+
+### PCB Layout
+
+![Final Micromouse PCB layout](Images/PCB_Layout.png)
+
+### Manufactured PCB
+
+![Physical Micromouse PCB — view 1](Images/Physical_PCB_1.jpg)
+
+![Physical Micromouse PCB — view 2](Images/Physical_PCB_2.jpg)
 
 ## Project Status
 
