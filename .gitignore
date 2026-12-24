@@ -1,0 +1,16 @@
+# KiCad local preferences and lock files
+*.kicad_prl
+*.lck
+*.kicad_swp
+*-backups/
+
+# CAD temporary and backup files
+*.bak
+*.autosave
+*.f3d~
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
